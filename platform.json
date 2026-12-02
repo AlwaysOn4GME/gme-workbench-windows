@@ -1,0 +1,118 @@
+{
+  "platform": "windows",
+  "dsh": "0.2.2-rc.5",
+  "node": "24.22.2",
+  "bundles": [
+    "@deepseek-ai/dsh-base",
+    "@deepseek-ai/dsh-web-app",
+    "agent-clone-refactor",
+    "agent-gme-workbench",
+    "agent-gme-summary",
+    "agent-gme-evidence",
+    "agent-gme-worktree",
+    "agent-gme-verify",
+    "agent-gme-task",
+    "agent-gme-source-catalog",
+    "agent-gme-chat-intake",
+    "agent-test-generation",
+    "agent-gme-capability-clone-detection",
+    "agent-gme-capability-clone-refactor",
+    "agent-gme-legacy-pages",
+    "agent-gme-clone-reports",
+    "agent-gme-remote-web",
+    "agent-gme-always-on"
+  ],
+  "externalOptionalBundles": [
+    "@wxg-prc-cpg/dsh-weknora"
+  ],
+  "components": {
+    "agent-clone-refactor": {
+      "directory": "clone-refactor",
+      "commit": "9431601f7434b0c983cfe1d25bb26fe9cfd3d388"
+    },
+    "agent-comment-generation": {
+      "directory": "comment-generation",
+      "commit": "31b86f124f912e8549da1d59948f1c4c3419b33b"
+    },
+    "agent-gme-always-on": {
+      "directory": "gme-always-on",
+      "commit": "b5d8438f8ca25518ff4364da370737c0af1b8b85"
+    },
+    "agent-gme-capability-clone-detection": {
+      "directory": "gme-capability-clone-detection",
+      "commit": "4e8a4a66a6bec9bf3688eab52f6aca76bf949e7d"
+    },
+    "agent-gme-capability-clone-refactor": {
+      "directory": "gme-capability-clone-refactor",
+      "commit": "86ee32af753d8437e3a46b04736f2767bf7329f2"
+    },
+    "agent-gme-capability-summary": {
+      "directory": "gme-capability-summary",
+      "commit": "27397a3e2752f4fa11b89d5afc992e074124316a"
+    },
+    "agent-gme-chat-intake": {
+      "directory": "gme-chat-intake",
+      "commit": "0dfe8736327ebb2458c6c058c65d825382789313"
+    },
+    "agent-gme-clone-reports": {
+      "directory": "gme-clone-reports",
+      "commit": "d8f9170df12fa0bb10a2225e5df9a254f27307cb"
+    },
+    "agent-gme-evidence": {
+      "directory": "gme-evidence",
+      "commit": "f7a3648cb48df03c2c53e4f6e3519568554ea104"
+    },
+    "agent-gme-example-capability": {
+      "directory": "gme-example-capability",
+      "commit": "aad9e6b1e7c773aa5225908d02e874b503c3f6d2"
+    },
+    "agent-gme-interface-optimization": {
+      "directory": "gme-interface-optimization",
+      "commit": "e9e4e1579dd9d5ad225b03248e8d96701c5b1a40"
+    },
+    "agent-gme-legacy-pages": {
+      "directory": "gme-legacy-pages",
+      "commit": "fce936980c54acf7eb6796a0eb8ed8ebbf4dcc23"
+    },
+    "agent-gme-pr": {
+      "directory": "gme-pr",
+      "commit": "3a654466c44c534f479ae67ec7c7e82a5376acb4"
+    },
+    "agent-gme-remote-web": {
+      "directory": "gme-remote-web",
+      "commit": "0a0d5391de7b4a7d94f38a98bcad16425dac595e"
+    },
+    "agent-gme-source-catalog": {
+      "directory": "gme-source-catalog",
+      "commit": "ab1b1bebed6118a7bd7843d611deb14d70cf45b8"
+    },
+    "agent-gme-summary": {
+      "directory": "gme-summary",
+      "commit": "9e8f0125d65b6c7bd382df693e13fc54f20f2469"
+    },
+    "agent-gme-task": {
+      "directory": "gme-task",
+      "commit": "d4cfcae2437440514c6347915d3432cc390e5a21"
+    },
+    "agent-gme-verify": {
+      "directory": "gme-verify",
+      "commit": "e938c0f4300bd48afd161bfec07603f44fff5f5e"
+    },
+    "agent-gme-workbench": {
+      "directory": "gme-workbench",
+      "commit": "c11f4be4a3ccc9217ebfc25bf7e1806a6599ffeb"
+    },
+    "agent-gme-worktree": {
+      "directory": "gme-worktree",
+      "commit": "0fd51759860fbf1088121b45e3ebeb85973944e4"
+    },
+    "agent-gme-shared": {
+      "directory": "shared",
+      "commit": "39b83dfe9e4535eae57341781d05566ab68fc49c"
+    },
+    "agent-test-generation": {
+      "directory": "test-generation",
+      "commit": "3a183ecd57cc53563a7cd04b3a4d1a5e726f047f"
+    }
+  }
+}

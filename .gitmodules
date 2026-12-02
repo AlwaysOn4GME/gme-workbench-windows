@@ -1,0 +1,66 @@
+[submodule "clone-refactor"]
+	path = agent/plugin/clone-refactor
+	url = ../agent-clone-refactor.git
+[submodule "comment-generation"]
+	path = agent/plugin/comment-generation
+	url = ../agent-comment-generation.git
+[submodule "gme-always-on"]
+	path = agent/plugin/gme-always-on
+	url = ../agent-gme-always-on.git
+[submodule "gme-capability-clone-detection"]
+	path = agent/plugin/gme-capability-clone-detection
+	url = ../agent-gme-capability-clone-detection.git
+[submodule "gme-capability-clone-refactor"]
+	path = agent/plugin/gme-capability-clone-refactor
+	url = ../agent-gme-capability-clone-refactor.git
+[submodule "gme-capability-summary"]
+	path = agent/plugin/gme-capability-summary
+	url = ../agent-gme-capability-summary.git
+[submodule "gme-chat-intake"]
+	path = agent/plugin/gme-chat-intake
+	url = ../agent-gme-chat-intake.git
+[submodule "gme-clone-reports"]
+	path = agent/plugin/gme-clone-reports
+	url = ../agent-gme-clone-reports.git
+[submodule "gme-evidence"]
+	path = agent/plugin/gme-evidence
+	url = ../agent-gme-evidence.git
+[submodule "gme-example-capability"]
+	path = agent/plugin/gme-example-capability
+	url = ../agent-gme-example-capability.git
+[submodule "gme-interface-optimization"]
+	path = agent/plugin/gme-interface-optimization
+	url = ../agent-gme-interface-optimization.git
+[submodule "gme-legacy-pages"]
+	path = agent/plugin/gme-legacy-pages
+	url = ../agent-gme-legacy-pages.git
+[submodule "gme-pr"]
+	path = agent/plugin/gme-pr
+	url = ../agent-gme-pr.git
+[submodule "gme-remote-web"]
+	path = agent/plugin/gme-remote-web
+	url = ../agent-gme-remote-web.git
+[submodule "gme-source-catalog"]
+	path = agent/plugin/gme-source-catalog
+	url = ../agent-gme-source-catalog.git
+[submodule "gme-summary"]
+	path = agent/plugin/gme-summary
+	url = ../agent-gme-summary.git
+[submodule "gme-task"]
+	path = agent/plugin/gme-task
+	url = ../agent-gme-task.git
+[submodule "gme-verify"]
+	path = agent/plugin/gme-verify
+	url = ../agent-gme-verify.git
+[submodule "gme-workbench"]
+	path = agent/plugin/gme-workbench
+	url = ../agent-gme-workbench.git
+[submodule "gme-worktree"]
+	path = agent/plugin/gme-worktree
+	url = ../agent-gme-worktree.git
+[submodule "shared"]
+	path = agent/plugin/shared
+	url = ../agent-gme-shared.git
+[submodule "test-generation"]
+	path = agent/plugin/test-generation
+	url = ../agent-test-generation.git

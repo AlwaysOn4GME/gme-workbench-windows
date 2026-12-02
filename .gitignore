@@ -1,0 +1,15 @@
+node_modules/
+.tools/
+.state/
+.dsh-home/
+__pycache__/
+*.pyc
+.venv/
+*.log
+.env
+.env.*
+*.sqlite*
+*.pem
+*.key
+repair-engine/
+agent/plugin/node_modules/
