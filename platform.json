@@ -88,7 +88,7 @@
     },
     "agent-gme-summary": {
       "directory": "gme-summary",
-      "commit": "9e8f0125d65b6c7bd382df693e13fc54f20f2469"
+      "commit": "96f399ccb0eb45c59206ab86b301493fe9c898f2"
     },
     "agent-gme-task": {
       "directory": "gme-task",

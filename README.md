@@ -21,7 +21,7 @@ npm.cmd install --prefix .tools/dsh-0.2.2-rc.5 --save-exact @deepseek-ai/dsh@0.2
 
 ## 配置能力
 
-首次启动建立独立的 `.state/dsh-home/profiles/web/`。在 DSH 中配置模型供应商，在本机准备已授权的 GME、ACIS、测试及编译工具。测试生成依照 [插件运行时说明](agent/plugin/test-generation/runtime/README.md) 配置引擎。缺陷修复从获授权的参考检出使用 `runtime/prepare-repair.mjs` 生成 `repair-engine/`。摘要生成依照 [插件说明](agent/plugin/gme-summary/README.md) 配置 Python 侧进程。飞书和 GitHub 入口通过主机上的私有配置文件启用。`GME_AUTO_CONFIG` 等自动任务设置应来自部署配置。接口优化的仓库授权、计时规则及执行器要求见 [接口优化说明](agent/plugin/gme-interface-optimization/README.md)。
+首次启动建立独立的 `.state/dsh-home/profiles/web/`。在 DSH 中配置模型供应商，在本机准备已授权的 GME、ACIS、测试及编译工具。测试生成依照 [插件运行时说明](agent/plugin/test-generation/runtime/README.md) 配置引擎。缺陷修复从获授权的参考检出使用 `runtime/prepare-repair.mjs` 生成 `repair-engine/`。摘要生成依照 [插件说明](agent/plugin/gme-summary/README.md) 配置 Python 侧进程。飞书和 GitHub 入口通过主机上的私有配置文件启用。`GME_AUTO_ROOT` 等自动任务设置应来自部署配置。接口优化的仓库授权、计时规则及执行器要求见 [接口优化说明](agent/plugin/gme-interface-optimization/README.md)。
 
 ## 维护
 
