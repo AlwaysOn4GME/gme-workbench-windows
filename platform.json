@@ -68,7 +68,7 @@
     },
     "agent-gme-interface-optimization": {
       "directory": "gme-interface-optimization",
-      "commit": "e9e4e1579dd9d5ad225b03248e8d96701c5b1a40"
+      "commit": "a5a720402ea4256dcfd0440066313f4518482824"
     },
     "agent-gme-legacy-pages": {
       "directory": "gme-legacy-pages",
