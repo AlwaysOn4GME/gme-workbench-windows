@@ -22,6 +22,12 @@
 [submodule "gme-clone-reports"]
 	path = agent/plugin/gme-clone-reports
 	url = ../agent-gme-clone-reports.git
+[submodule "gme-context-audit"]
+	path = agent/plugin/gme-context-audit
+	url = ../agent-gme-context-audit.git
+[submodule "gme-context-guard"]
+	path = agent/plugin/gme-context-guard
+	url = ../agent-gme-context-guard.git
 [submodule "gme-evidence"]
 	path = agent/plugin/gme-evidence
 	url = ../agent-gme-evidence.git
@@ -34,6 +40,9 @@
 [submodule "gme-legacy-pages"]
 	path = agent/plugin/gme-legacy-pages
 	url = ../agent-gme-legacy-pages.git
+[submodule "gme-memory"]
+	path = agent/plugin/gme-memory
+	url = ../agent-gme-memory.git
 [submodule "gme-pr"]
 	path = agent/plugin/gme-pr
 	url = ../agent-gme-pr.git
@@ -64,3 +73,4 @@
 [submodule "test-generation"]
 	path = agent/plugin/test-generation
 	url = ../agent-test-generation.git
+
